@@ -13,4 +13,4 @@ Built for community growth, reward and trust on Sui.
 - Website: https://gratonsui.com
 - Telegram: https://t.me/gratonsui
 - X / Twitter: https://x.com/gratonsui
-- GitHub: https://github.com/gratonsui2026/GRAT-on-Sui
+  - GitHub:       https://github.com/gratonsui2026/GRAT-on-Sui
