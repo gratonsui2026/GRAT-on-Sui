@@ -1,3 +1,5 @@
+[[GRAT ON SUI](https://files.catbox.moe/kjpxot.jpg)](https://github.com/Tirmizi-saad-abdullahi/GRAT-ON-SUI/blob/main/WHITEPAPER.md)
+
 # GRAT on Sui
 
 **GRAT = Growth, Reward And Trust**
