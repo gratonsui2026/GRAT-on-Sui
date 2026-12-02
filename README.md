@@ -10,7 +10,8 @@ Community token on Sui Blockchain.
 ## Why GRAT?
 Built for community growth, reward and trust on Sui.
 ## Links
-- **Website:** [https://gratonsui.com](https://gratonsui.com)
-- **Telegram:** [t.me/gratonsui](https://t.me/gratonsui)
-- **X / Twitter:** [@gratonsui](https://x.com/gratonsui)
-https://github.com/gratonsui2026/GRAT-on-Sui
+- **Website:** https://gratonsui.com
+- **Telegram:** t.me/gratonsui
+- **X / Twitter:** @gratonsui
+- **GitHub:**
+- https://github.com/gratonsui2026/GRAT-on-Sui
